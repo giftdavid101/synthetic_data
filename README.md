@@ -1,1 +1,1 @@
-limited datasets can be a problem when working on your project.That's why i have created this repo and it contains datas that looks realistic. Feel free to download for your projects if you find them useful. Reach out if you want me to create dummy datasets for you.
+limited datasets can be a problem when working on your project.That's why i have created this repo and it contains datas that looks realistic. Feel free to download for your projects if you find them useful. Reach out via (giftdavid101@gmail.com) if you want me to create dummy datasets for you.
